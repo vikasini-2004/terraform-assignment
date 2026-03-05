@@ -7,7 +7,7 @@ BigQuery Dataset
 Cloud Functions (infrastructure only)
 GKE Cluster
 Cloud Composer Environment
-A Python script to automate bucket creation
+A Python script to automate service account creation and assigning iam role
 
 The main goal was to understand how cloud services work, how Terraform modules keep things organized, and how Python can help automate repetitive tasks.
 
