@@ -19,7 +19,6 @@ resource "google_container_cluster" "cluster" {
     workload_pool = "${var.project_id}.svc.id.goog"
   }
  
-  # 👇 add this
   timeouts {
     create = "60m"
     update = "60m"
